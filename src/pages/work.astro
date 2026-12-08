@@ -16,19 +16,9 @@ const photos = [
 ];
 ---
 
-<PageLayout
-  title="Gallery"
-  eyebrow="Photography"
-  description=""
->
+<PageLayout title="Gallery" eyebrow="Photography" description="">
   <div class="photo-gallery">
-    {photos.map((photo) => (
-      <img
-        src={photo}
-        alt="Gallery photograph"
-        loading="lazy"
-      />
-    ))}
+    {photos.map((photo) => <img src={photo} alt="Gallery photograph" loading="lazy" />)}
   </div>
 </PageLayout>
 
@@ -53,10 +43,10 @@ const photos = [
     }
   }
   :global(body h1) {
-  font-family: 'UnifrakturCook', cursive !important;
-  font-size: clamp(3.5rem, 9vw, 6rem) !important;
-  font-weight: 700;
-  color: #263f51;
-  letter-spacing: 1px;
-}
+    font-family: 'UnifrakturCook', cursive !important;
+    font-size: clamp(3.5rem, 9vw, 6rem) !important;
+    font-weight: 700;
+    color: #263f51;
+    letter-spacing: 1px;
+  }
 </style>

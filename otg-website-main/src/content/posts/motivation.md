@@ -1,4 +1,3 @@
-
 ---
 title: "No. 20 Arizona's 8-0 Performance Marks a Second-Straight Run-Rule Against Houston in Their Big 12 Series"
 bigTitle: 'Motivation'

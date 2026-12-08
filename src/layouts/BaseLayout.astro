@@ -1,4 +1,3 @@
-
 ---
 interface Props {
   title?: string;
@@ -12,14 +11,9 @@ const {
   image,
 } = Astro.props;
 
-const canonical = new URL(
-  Astro.url.pathname,
-  Astro.site ?? Astro.url
-).toString();
+const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).toString();
 
-const ogImage = image
-  ? new URL(image, Astro.site ?? Astro.url).toString()
-  : undefined;
+const ogImage = image ? new URL(image, Astro.site ?? Astro.url).toString() : undefined;
 ---
 
 <!doctype html>
@@ -27,30 +21,18 @@ const ogImage = image
   <head>
     <meta charset="UTF-8" />
 
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
-    
+
     <!-- OTG logo in Safari browser tab -->
-    <link rel="icon" type="image/png" href="/images/OTG.PNG?v=10">
+    <link rel="icon" type="image/png" href="/images/OTG.PNG?v=10" />
     <link rel="canonical" href={canonical} />
 
-    <link
-      rel="alternate"
-      type="application/rss+xml"
-      title="Off The Grid"
-      href="/rss.xml"
-    />
+    <link rel="alternate" type="application/rss+xml" title="Off The Grid" href="/rss.xml" />
 
-    <link
-      rel="sitemap"
-      type="application/xml"
-      href="/sitemap-index.xml"
-    />
+    <link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -58,25 +40,15 @@ const ogImage = image
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
 
-    {ogImage && (
-      <meta property="og:image" content={ogImage} />
-    )}
+    {ogImage && <meta property="og:image" content={ogImage} />}
 
     <!-- Twitter -->
-    <meta
-      name="twitter:card"
-      content="summary_large_image"
-    />
+    <meta name="twitter:card" content="summary_large_image" />
 
     <meta name="twitter:title" content={title} />
-    <meta
-      name="twitter:description"
-      content={description}
-    />
+    <meta name="twitter:description" content={description} />
 
-    {ogImage && (
-      <meta name="twitter:image" content={ogImage} />
-    )}
+    {ogImage && <meta name="twitter:image" content={ogImage} />}
 
     <!-- Browser tab title -->
     <title>{title}</title>

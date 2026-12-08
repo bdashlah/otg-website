@@ -1,4 +1,3 @@
-
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -18,15 +17,19 @@ const pinned = posts[0];
   <div class="otg-top-marquee" aria-label="Off The Grid sports culture community">
     <div class="otg-top-marquee__track" aria-hidden="true">
       <div class="otg-top-marquee__group">
-        {Array.from({ length: 4 }, () => (
-          <span>OFF THE GRID ✦ SPORTS • CULTURE • COMMUNITY ✦</span>
-        ))}
+        {
+          Array.from({ length: 4 }, () => (
+            <span>OFF THE GRID ✦ SPORTS • CULTURE • COMMUNITY ✦</span>
+          ))
+        }
       </div>
 
       <div class="otg-top-marquee__group">
-        {Array.from({ length: 4 }, () => (
-          <span>OFF THE GRID ✦ SPORTS • CULTURE • COMMUNITY ✦</span>
-        ))}
+        {
+          Array.from({ length: 4 }, () => (
+            <span>OFF THE GRID ✦ SPORTS • CULTURE • COMMUNITY ✦</span>
+          ))
+        }
       </div>
     </div>
   </div>
@@ -115,4 +118,3 @@ const pinned = posts[0];
     }
   }
 </style>
-

@@ -1,4 +1,3 @@
-
 ---
 title: 'Sunnyside Boys Wrestling Looks to Continue Dominance in 2026-2027 Season'
 bigTitle: 'Chasing 40'

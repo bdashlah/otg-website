@@ -1,16 +1,15 @@
-
 ---
-title: "Southern Arizona Volleyball Breakdown Ahead of Playoffs (Part 1)"
-bigTitle: "Southern Arizona Volleyball"
-headline: "Southern Arizona Volleyball Breakdown Ahead of Playoffs (Part 1)"
-excerpt: "Jose Vega breaks down four Southern Arizona volleyball teams heading into the state playoffs."
+title: 'Southern Arizona Volleyball Breakdown Ahead of Playoffs (Part 1)'
+bigTitle: 'Southern Arizona Volleyball'
+headline: 'Southern Arizona Volleyball Breakdown Ahead of Playoffs (Part 1)'
+excerpt: 'Jose Vega breaks down four Southern Arizona volleyball teams heading into the state playoffs.'
 date: 2026-11-06
-cover: "/images/OTG.PNG"
-author: "Jose Vega"
+cover: '/images/OTG.PNG'
+author: 'Jose Vega'
 ---
-
 
 ## Ironwood Ridge
+
 ![Ironwood Ridge Volleyball](/images/ironridge.jpg)
 **Best Wins:** Mica Mountain, Saguaro, CDO, Sahuarita, Sunrise Mountain
 
@@ -49,6 +48,7 @@ This team wins games through a balanced approach and the tenacity to win close s
 With wins against Canyon del Oro and Sunrise Mountain, Salpointe Catholic has proven they can make a playoff run.
 
 ## Mica Mountain
+
 ![Mica Mountain Volleyball](/images/mica-mountain.jpg)
 
 **Best Wins:** Buena, Sahuarita
@@ -72,6 +72,7 @@ Mica Mountain wins games by pushing a quicker tempo and using their energy to ov
 With wins against Buena and Sahuarita, Mica Mountain has proved they can make a deep playoff run this November.
 
 ## Pueblo
+
 ![Pueblo Volleyball](/images/pueblo.jpg)
 **Best Wins:** Buena, Cienega
 

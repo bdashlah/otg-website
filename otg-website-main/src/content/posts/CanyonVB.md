@@ -1,4 +1,3 @@
-
 ---
 title: 'Canyon del Oro Volleyball Advances to 5A State Quarterfinals After Sweeping Pueblo'
 bigTitle: 'Quarterfinal Bound'

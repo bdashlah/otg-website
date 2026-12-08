@@ -1,4 +1,3 @@
-
 ---
 title: 'Marana Football to Face Desert Mountain After Defeating Sunnyslope 45-35'
 bigTitle: 'Quarterfinal Showdown'

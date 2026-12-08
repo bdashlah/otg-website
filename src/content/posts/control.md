@@ -1,4 +1,3 @@
-
 ---
 title: 'Tucson Sugar Skulls Get Their First Win at Home Despite Injuries in the Rotation'
 bigTitle: 'Control'

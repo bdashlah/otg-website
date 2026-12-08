@@ -1,4 +1,3 @@
-
 ---
 interface Props {
   title: string;
@@ -6,11 +5,7 @@ interface Props {
   pageNumber?: string;
 }
 
-const {
-  title,
-  pinnedLabel = 'Latest Stories',
-  pageNumber = 'NO. 01'
-} = Astro.props;
+const { title, pinnedLabel = 'Latest Stories', pageNumber = 'NO. 01' } = Astro.props;
 ---
 
 <div class="blog-header blog-is-sticky">

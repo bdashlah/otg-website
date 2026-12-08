@@ -1,4 +1,3 @@
-
 ---
 title: 'Sunnyside Boys Soccer Looks to Build on 21-2 Season With Deep Playoff Run'
 bigTitle: 'Championship Ambitions'

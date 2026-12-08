@@ -1,4 +1,3 @@
-
 ---
 title: 'Ironwood Ridge Volleyball Wins Program’s First-Ever State Championship in Southern Arizona Showdown'
 bigTitle: 'State Champions'
@@ -10,7 +9,14 @@ readTime: '4 Min Read'
 date: 2026-11-14
 cover: '/OTG.PNG'
 featured: true
-tags: ['volleyball', 'ironwood-ridge', 'high-school-sports', '4a-state-championship', 'southern-arizona']
+tags:
+  [
+    'volleyball',
+    'ironwood-ridge',
+    'high-school-sports',
+    '4a-state-championship',
+    'southern-arizona',
+  ]
 ---
 
 Ironwood Ridge and Mica Mountain put on a show for the third time this season, representing Southern Arizona in the 4A State Championship Final on Saturday, November 14, at Arizona Veterans' Memorial Coliseum.

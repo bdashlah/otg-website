@@ -15,11 +15,7 @@ const renderHeadline = (headline: string, emphasis?: string) => {
 };
 ---
 
-<PageLayout
-  title="The Blog"
-  eyebrow="Journal"
-  description="Field Notes."
->
+<PageLayout title="The Blog" eyebrow="Journal" description="Field Notes.">
   <div class="post-list">
     {
       posts.map((post) => {

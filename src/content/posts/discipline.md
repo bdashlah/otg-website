@@ -1,4 +1,3 @@
-
 ---
 title: 'Ironwood Ridge Volleyball Defeats Mica Mountain in Three Sets for a Top Position in 4A Playoff Standings'
 bigTitle: 'Discipline'
