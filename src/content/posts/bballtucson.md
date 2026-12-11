@@ -8,7 +8,7 @@ excerpt: 'Junior guard Traveon Banks delivers a standout performance with 28 poi
 author: 'Jose Vega'
 readTime: '3 min read'
 date: '2026-12-03'
-cover: '/BASKETBALL.png'
+cover: '/images/BASKETBALL.png'
 featured: true
 tags: ['Basketball', 'Tucson High', 'Salpointe Catholic', 'High School Sports', 'Arizona']
 ---
