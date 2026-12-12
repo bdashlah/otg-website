@@ -7,7 +7,7 @@ excerpt: 'Led by Traveon Banks’ 28-point performance, Tucson High defeated Sal
 author: 'Jose Vega'
 readTime: '4 Min Read'
 date: 2026-12-03
-cover: '/OTG.PNG'
+cover: '/BASKETBALL,png'
 featured: true
 tags:
   [
