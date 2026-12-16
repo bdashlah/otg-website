@@ -7,7 +7,7 @@ excerpt: 'With 39 team state championships, Sunnyside Boys Wrestling looks to ex
 author: 'Jose Vega'
 readTime: '3 Min Read'
 date: 2026-11-10
-cover: '/SUNNYSIDE WRESTLING.jpg'
+cover: '/images/sswrestle.jpg'
 featured: true
 tags: ['wrestling', 'sunnyside-wrestling', 'high-school-sports', '2026-2027-season']
 ---
