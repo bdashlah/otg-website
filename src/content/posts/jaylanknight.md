@@ -7,7 +7,7 @@ excerpt: 'Former Tucson High Badger Jaylan Knight is making an impact in Georgia
 author: 'Jose Vega'
 readTime: '4 Min Read'
 date: 2026-12-14
-cover: /images/jaylanknight.png'
+cover: '/images/jaylanknight.png'
 featured: false
 tags:
   [
