@@ -8,7 +8,7 @@ author: 'Jose Vega'
 readTime: '4 Min Read'
 date: 2026-11-14
 cover: '/images/ironridge.jpg'
-featured: true
+featured: false
 tags:
   [
     'volleyball',

@@ -8,7 +8,7 @@ author: 'Jose Vega'
 readTime: '4 Min Read'
 date: 2026-11-10
 cover: '/OTG.PNG'
-featured: true
+featured: false
 tags: ['soccer', 'sunnyside', 'boys-soccer', 'high-school-sports', 'southern-arizona']
 ---
 

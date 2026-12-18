@@ -8,7 +8,7 @@ author: 'Jose Vega'
 readTime: '4 Min Read'
 date: 2026-11-06
 cover: '/OTG.PNG'
-featured: true
+featured: false
 tags: ['football', 'marana', 'high-school-sports', '5a-state-tournament', 'southern-arizona']
 ---
 

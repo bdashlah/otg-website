@@ -8,7 +8,7 @@ author: 'Jose Vega'
 readTime: '4 Min Read'
 date: 2026-12-03
 cover: '/images/BASKETBALL.png'
-featured: true
+featured: false
 tags:
   [
     'basketball',

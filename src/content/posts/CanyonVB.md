@@ -8,7 +8,7 @@ author: 'Jose Vega'
 readTime: '3 Min Read'
 date: 2026-11-06
 cover: '/OTG.PNG'
-featured: true
+featured: false
 tags: ['volleyball', 'canyon-del-oro', 'high-school-sports', '5a-state-tournament']
 ---
 

@@ -5,7 +5,10 @@ import Menu from '../components/Menu.astro';
 import StickyHeader from '../components/StickyHeader.astro';
 import FeaturedArticle from '../components/FeaturedArticle.astro';
 
-const posts = await getCollection('posts', ({ data }) => data.featured);
+const posts = await getCollection(
+  'posts',
+  ({ data }) => data.featured === true && !data.draft
+);
 
 posts.sort((a, b) => +b.data.date - +a.data.date);
 
@@ -96,7 +99,6 @@ const pinned = posts[0];
   .otg-top-marquee__group span {
     flex-shrink: 0;
     font-size: 13px;
-
     font-weight: 700;
     letter-spacing: 3px;
     padding-right: 36px;

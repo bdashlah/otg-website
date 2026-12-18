@@ -8,7 +8,7 @@ author: 'Jose Vega'
 readTime: '3 Min Read'
 date: 2026-11-10
 cover: '/images/sswrestle.jpg'
-featured: true
+featured: false
 tags: ['wrestling', 'sunnyside-wrestling', 'high-school-sports', '2026-2027-season']
 ---
 
