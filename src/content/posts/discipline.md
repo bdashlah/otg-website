@@ -8,7 +8,7 @@ author: 'Jose Vega'
 readTime: '3 Min Read'
 date: 2026-10-06
 cover: '/OTG.PNG'
-featured: true
+featured: false
 tags: ['volleyball', 'ironwood-ridge', 'mica-mountain', 'high-school-sports']
 ---
 

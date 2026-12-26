@@ -5,12 +5,17 @@ interface Props {
   pageNumber?: string;
 }
 
-const { title, pinnedLabel = 'Latest Stories', pageNumber = 'NO. 01' } = Astro.props;
+const {
+  title,
+  pinnedLabel = 'Latest Stories',
+  pageNumber = 'NO. 01'
+} = Astro.props;
 ---
 
 <div class="blog-header blog-is-sticky">
   <div class="blog-article header-article">
     <div class="blog-big__title">{title}</div>
+
     <div class="blog-menu rounded small-title">
       {pinnedLabel}
     </div>
@@ -37,13 +42,14 @@ const { title, pinnedLabel = 'Latest Stories', pageNumber = 'NO. 01' } = Astro.p
     max-width: none;
   }
 
+  /* Featured heading */
   .blog-big__title {
-    font-size: clamp(5rem, 10vw, 10rem);
+    font-size: 38px;
     font-weight: 800;
-    line-height: 1;
-    letter-spacing: -0.06em;
+    line-height: 1.1;
+    letter-spacing: -0.04em;
     white-space: normal;
-    overflow-wrap: normal;
+    overflow-wrap: anywhere;
   }
 
   .blog-menu {
@@ -57,9 +63,10 @@ const { title, pinnedLabel = 'Latest Stories', pageNumber = 'NO. 01' } = Astro.p
     padding: 12px 0;
   }
 
+  /* Mobile layout */
   @media (max-width: 768px) {
     .blog-big__title {
-      font-size: clamp(4rem, 14vw, 7rem);
+      font-size: 32px;
     }
 
     .page-number {

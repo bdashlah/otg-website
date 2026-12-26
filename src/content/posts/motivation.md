@@ -8,7 +8,7 @@ author: 'Jose Vega'
 readTime: '3 Min Read'
 date: 2026-04-18
 cover: '/OTG.PNG'
-featured: true
+featured: false
 pageNumber: 'NO. 01'
 tags: ['softball', 'arizona-wildcats', 'big-12', 'sports']
 ---

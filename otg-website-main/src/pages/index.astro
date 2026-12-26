@@ -1,4 +1,3 @@
-
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -35,7 +34,7 @@ const pinned = posts[0];
     <Menu />
 
     <StickyHeader
-      title="Self"
+      title="Featured"
       pinnedLabel="Latest Stories"
       pageNumber={pinned?.data.pageNumber ?? 'NO. 01'}
     />
@@ -61,12 +60,14 @@ const pinned = posts[0];
 </BaseLayout>
 
 <style>
+  /* Moving banner */
   .otg-top-marquee {
     position: sticky;
     top: 0;
     left: 0;
     width: 100%;
     height: 38px;
+    box-sizing: border-box;
     background: #050b14;
     color: #ffffff;
     overflow: hidden;
@@ -92,13 +93,13 @@ const pinned = posts[0];
 
   .otg-top-marquee__group span {
     flex-shrink: 0;
-    font-size: 13px;this is good but we need the nav bar on the side to be lowered
-
+    font-size: 13px;
     font-weight: 700;
     letter-spacing: 3px;
     padding-right: 36px;
   }
 
+  /* Moving banner animation */
   @keyframes otg-marquee-scroll {
     from {
       transform: translateX(0);
@@ -109,10 +110,17 @@ const pinned = posts[0];
     }
   }
 
+  /* Lower the desktop side navigation by 38px */
+  @media (min-width: 1024px) {
+    .blog :global(.blog-part.is-menu) {
+      margin-top: 38px;
+    }
+  }
+
+  /* Accessibility */
   @media (prefers-reduced-motion: reduce) {
     .otg-top-marquee__track {
       animation: none;
     }
   }
 </style>
-

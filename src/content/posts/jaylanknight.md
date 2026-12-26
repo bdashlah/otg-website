@@ -8,7 +8,7 @@ author: 'Jose Vega'
 readTime: '4 Min Read'
 date: 2026-12-14
 cover: '/images/jaylanknight.png'
-featured: false
+featured: true
 tags:
   [
     'basketball',

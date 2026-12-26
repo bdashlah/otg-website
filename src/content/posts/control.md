@@ -8,7 +8,7 @@ author: 'Jose Vega'
 readTime: '3 Min Read'
 date: 2026-04-19
 cover: '/OTG.PNG'
-featured: true
+featured: false
 tags: ['football', 'tucson-sugar-skulls', 'sports']
 ---
 
