@@ -8,7 +8,7 @@ interface Props {
 const {
   title,
   pinnedLabel = 'Latest Stories',
-  
+  pageNumber = 'NO. 01'
 } = Astro.props;
 ---
 
@@ -21,7 +21,9 @@ const {
     </div>
   </div>
 
-  
+  <div class="blog-article page-number">
+    {pageNumber}
+  </div>
 </div>
 
 <style>
