@@ -7,7 +7,7 @@ excerpt: 'Led by Ashlyn Quiri, Kallie George, and Marcella Landers, Ironwood Rid
 author: 'Jose Vega'
 readTime: '4 Min Read'
 date: 2026-11-14
-cover: '/images/ironridge.jpg'
+cover: '/images/kallie.jpeg'
 featured: false
 tags:
   [
